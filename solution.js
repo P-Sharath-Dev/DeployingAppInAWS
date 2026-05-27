@@ -1,2 +1,2 @@
-export const AWS_LINK = "";
+export const AWS_LINK = "http://98.130.46.106:3000/";
 export const PORT = 3000;
